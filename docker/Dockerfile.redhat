@@ -1,0 +1,3 @@
+# External container base and dependencies are not configured.
+FROM scratch
+COPY EXTERNAL_DEPENDENCIES_NOT_CONFIGURED /unavailable
